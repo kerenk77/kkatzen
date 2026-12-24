@@ -1,0 +1,23 @@
+/* התאמת הדפים הקיימים לטלפון. נטען אחרי style.css ולא משנה את התצוגה במחשב */
+h1{text-wrap:balance}
+@media(max-width:900px){
+ *{min-width:0}
+ img{max-width:100%}
+ .site-header{position:static;flex-direction:column;gap:12px;padding:14px 20px}
+ .site-header nav{display:grid;grid-template-columns:auto auto;justify-content:center;gap:12px 32px}
+ .site-header nav span{display:none}
+ .hero{flex-direction:column;gap:32px;padding:32px 20px 48px}
+ .hero::before{width:320px;height:320px;right:50%;transform:translate(50%,-50%)}
+ .hero h1{font-size:2.1rem;line-height:1.2}
+ .text{max-width:100%}
+ .book-cover,.hero>img{width:min(420px,80vw);max-width:100%;transform:none}
+ .showcase{grid-template-columns:minmax(0,1fr);gap:26px;padding:0 20px;margin:44px auto}
+ .showcase img{height:auto}
+ .books,.process,.illustrations,.about,.contact,.case-study{padding-inline:20px}
+ .books-grid{padding:0}
+ .books-tag2{font-size:2rem;letter-spacing:0}
+}
+@media(max-width:600px){
+ .project-list{grid-template-columns:minmax(0,1fr);text-align:center;gap:8px}
+ .case-study p{line-height:1.9}
+}
